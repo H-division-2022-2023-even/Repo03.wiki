@@ -62,6 +62,7 @@ Hence,
 
 The specifications for MG995 servo motor: 
 
+![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/16515f13-c7fa-4e4f-b9c4-44f350b3c425)
 
 
 for 4 servo motors, 
