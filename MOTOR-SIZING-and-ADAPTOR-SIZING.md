@@ -1,4 +1,4 @@
-**# MOTOR SIZING** 
+# **MOTOR SIZING** 
 
 ## VOLUME
 Volume of Thumb : 16.05932 cubic centimeters 
@@ -52,7 +52,21 @@ From the given data, for the stall torque of 10 kg-cm , the ideal servo motor mo
 
 
 Hence, 
-# Tower Pro MG995 is the ideal servo motor for the project. 
+
+## Tower Pro MG995 is the ideal servo motor for the project. 
+![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/0e229b75-5595-4a57-b3ac-6da2775c392a)
+
+
+
+# ADAPTOR SIZING 
+
+The specifications for MG995 servo motor: 
+
+
+
+for 4 servo motors, 
+= 9.1 mA * 4
+= 36.4 mA
 
 
 
