@@ -1,6 +1,8 @@
 ## VOLUME
 Volume of Thumb : 16.05932 cubic centimeters 
+
 Volume of one finger : 9.96886 cubic centimeters
+
 Volume of four fingers : 39.8755 cubic centimeters
 
 Total volume = 55.93482 cubic centimeters
