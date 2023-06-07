@@ -69,7 +69,9 @@ for 4 servo motors,
 = 36.4 mA
 
 = 36.4 mA * 1.2 
+
 = 43.68 mA
+
 = 0.04368 A 
 
 
