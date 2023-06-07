@@ -10,7 +10,8 @@ Total volume = 55.93482 cubic centimeters
 ## DENSITY
 Density of PVC : 1.48 * 10^-3 kg/cm3
 
-### Coefficient of friction of PVC : 0.4
+
+Coefficient of friction of PVC : 0.4
 
 ## MASS 
 Mass = density * volume 
@@ -46,7 +47,10 @@ Torque = 10 kg cm
 From the given data, for the stall torque of 10 kg-cm , the ideal servo motor model is Tower Pro MG995 
 
 
-# Tower Pro MG995 is the ideal servo motor the the project. 
+
+
+Hence, 
+# Tower Pro MG995 is the ideal servo motor for the project. 
 
 
 
