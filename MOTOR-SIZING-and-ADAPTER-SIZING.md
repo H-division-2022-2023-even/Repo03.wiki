@@ -68,6 +68,14 @@ for 4 servo motors,
 = 9.1 mA * 4
 = 36.4 mA
 
+= 36.4 mA * 1.2 
+= 43.68 mA
+= 0.04368 A 
+
+
+
+
+## Therefore, we use 5V 1A Adapter 
 
 
 
