@@ -36,10 +36,14 @@ Torque = force * perpendicular distance
 Torque = 10 kg cm
 
 
-## Servo motor specifications:
+
+
+## SERVO MOTOR SPECIFICATIONS:
 
 ![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/32bc0ca1-a885-4835-a95f-f7080ef6b068)
 
+
+From the given data, for the stall torque of 10 kg-cm , the ideal servo motor model is Tower Pro MG995 
 
 
 
