@@ -46,6 +46,7 @@ Torque = 10 kg cm
 From the given data, for the stall torque of 10 kg-cm , the ideal servo motor model is Tower Pro MG995 
 
 
+# Tower Pro MG995 is the ideal servo motor the the project. 
 
 
 
