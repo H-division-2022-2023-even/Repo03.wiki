@@ -62,18 +62,20 @@ Hence,
 
 The specifications for MG995 servo motor: 
 
-![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/16515f13-c7fa-4e4f-b9c4-44f350b3c425)
 
+![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/5cce57bf-0a30-4854-a5e8-ff6d8aec884e)
 
-for 4 servo motors, 
-= 9.1 mA * 4
-= 36.4 mA
+Current draw at idle : 10 mA
 
-= 36.4 mA * 1.2 
+Therefore, for 4 servo motors, 
+= 10 mA * 4
+= 40 mA
 
-= 43.68 mA
+= 40 mA * 1.2 
 
-= 0.04368 A 
+= 48 mA
+
+= 0.048 A 
 
 
 
