@@ -1,3 +1,4 @@
+# MAIN COMPONENTS:-
 |## Consumables|## Specification as per BOM|## Quantity|## Total|## Unit Embodied energy|## Total Embodied energy|
 |--------------|---------------------------|-----------|--------|-----------------------|------------------------|
 |Acrylic sheet|L=0.14m/B=0.12m/T=0.03m/V=0.000504m^3/W=0.116kg|2|W=0.232kg|117MJ/kg|27.144MJ|
@@ -8,5 +9,10 @@
 |L-clamp[S]|S=1/2inch/W=0.007kg|8|W=0.056kg|25MJ/kg|1.4MJ|
 |Nut & bolt|L=0.022m/D=0.005m/W=0.002|50|W=0.1kg|25MJ/kg|2.5MJ|
 |-|-|-|-|427.37MJ/kg|120.44MJ|
+# ALTERNATES:-
+|## Consumables|## Specification as per BOM|## Quantity|## Total|## Unit Embodied energy|## Total Embodied energy|
+|--------------|---------------------------|-----------|--------|-----------------------|------------------------|
+|Polycarbonate|L=0.14m/B=0.12m/T=0.03m/V=0.000504m^3/W=0.116kg|2|W=0.232kg|87MJ/kg|20.18MJ|
+
 
 
