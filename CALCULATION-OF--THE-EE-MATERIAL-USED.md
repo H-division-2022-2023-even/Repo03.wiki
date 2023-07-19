@@ -10,9 +10,16 @@
 |Nut & bolt|L=0.022m/D=0.005m/W=0.002|50|W=0.1kg|25MJ/kg|2.5MJ|
 |-|-|-|-|427.37MJ/kg|120.44MJ|
 # ALTERNATES:-
+### We can use polycarbonate instead of acrylic sheet, which has less embodied energy.
 |## Consumables|## Specification as per BOM|## Quantity|## Total|## Unit Embodied energy|## Total Embodied energy|
 |--------------|---------------------------|-----------|--------|-----------------------|------------------------|
 |Polycarbonate|L=0.14m/B=0.12m/T=0.03m/V=0.000504m^3/W=0.116kg|2|W=0.232kg|87MJ/kg|20.18MJ|
+
+
+The embodied energy of a Polycarbonate transparent sheet is 87MJ/kg.
+So total embodied energy of the system=113.476MJ.
+
+
 
 
 
