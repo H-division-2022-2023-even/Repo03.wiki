@@ -46,41 +46,39 @@ Torque = 10 kg cm
 ![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/32bc0ca1-a885-4835-a95f-f7080ef6b068)
 
 
-**From the given data, for the stall torque of 10 kg-cm , the ideal servo motor model is Tower Pro MG995**
+**From the given data, for the stall torque of 9.8 kg-cm , the ideal servo motor model is Tower Pro MG996R**
 
 
 
 
 Hence, 
 
-## 7) Tower Pro MG995 is the ideal servo motor for the project. 
-![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/0e229b75-5595-4a57-b3ac-6da2775c392a)
-
-
+## 7) Tower Pro MG996R is the ideal servo motor for the project. 
+![](https://quartzcomponents.com/cdn/shop/products/MG996RMetalGearServo_1024x1024.jpg?v=1651063574)
 
 # 8) ADAPTOR SIZING 
 
-The specifications for MG995 servo motor: 
+The specifications for MG996R servo motor: 
 
 
-![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130601795/5cce57bf-0a30-4854-a5e8-ff6d8aec884e)
+![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130588095/313780db-728c-4e55-b61b-db11883d7e30)
 
-Current draw at idle : 10 mA
+Current draw at idle : 520 mA
 
 Therefore, for 4 servo motors, 
-= 10 mA * 4
-= 40 mA
+= 500 mA * 4
+= 2000 mA
 
-= 40 mA * 1.2 
+= 2000 mA * 1.2 
 
-= 48 mA
+= 2400 mA
 
-= 0.048 A 
-
-
+= 2.4 A 
 
 
-## Therefore, we use 5V 1A Adapter 
+
+
+## Therefore, we use 5V 2A Adapter 
 
 
 
