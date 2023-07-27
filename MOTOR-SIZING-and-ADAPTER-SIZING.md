@@ -63,7 +63,7 @@ The specifications for MG996R servo motor:
 
 ![image](https://github.com/H-division-2022-2023-even/Repo03/assets/130588095/313780db-728c-4e55-b61b-db11883d7e30)
 
-Current draw at idle : 520 mA
+Current draw at idle : 500 mA
 
 Therefore, for 4 servo motors, 
 = 500 mA * 4
