@@ -1,6 +1,6 @@
 # Welcome to Team 3 Repository!
 
-*Project - Skittle Sorting Bot(Color Based)*
+*Project -HUMAN ARM MIMICKING BOT*
 
 ### Table Of Contents : 
 |Sl. no. | Topic |
